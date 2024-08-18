@@ -1,0 +1,19 @@
+## Origin of IzaacCoding36
+
+_Firstly, hello, I'm Izaac Colodel de Oliveira, I'm a 16 year old young man, I live in Curitiba, Capital of the state of Paraná, in Brazil. After a few years of learning about IT, starting during the pandemic years, I decided to dedicate myself fully to it. A few years later, I started developing websites and designs using some mobile platforms, since at the time I didn't have a computer or notebook._
+
+_At first, I started developing some minigames on the scratch platform at my school, but nothing more than that. A year later, I started learning web development through courses provided by my school that are funded by the state government for students._
+
+_In the midst of these developments, I didn't have a way to share all these great projects I created, so I decided to create a name to host my projects and (optionally) my professional future. This way, I created the name IzaacCoding36, which is being used for the github and courses I am currently taking._
+
+_I'm learning more Front-End concepts and other areas of web development, other than that, I'm studying programming with bash-script, python, sql and some Data Science concepts, and everything I'm studying I use to automate my tasks and improve the projects I have already developed. And that includes IzaacWeb._
+
+_About my profile pictures: Well, I just like Halo games, that's all._
+
+_Currently, I am studying hard to pass the national high school exam in my country so that I can enter a university, in the meantime, I'm participating in 2 competitions, one is the Agrinho competition, which reports on the study of young people to help the rural area, and I'm competing in two forms of this competition (Programming and Writing), and the other is the Maratona Tech, a "contest" held across the country to boost technological studies in public schools in my country._
+
+## Origin of the IzaacWeb website
+
+_The idea of ​​sharing my knowledge and projects was the pillar for creating my website. At the beginning, it wasn't easy to develop it, as I didn't have a cell phone at the time and so I had no idea about screen proportions, and I also didn't have much experience in creating websites, as I was just starting out learning these concepts._
+
+_Currently, I want this website to be my portal to share all my knowledge, my projects, and who I am, as I feel extremely comfortable creating this website and telling a little more about myself here. I'm very happy to be able to show off everything I've already achieved while developing IzaacWeb, and I intend to improve many more things that I don't know yet._
