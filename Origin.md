@@ -10,7 +10,9 @@ _I'm learning more Front-End concepts and other areas of web development, other 
 
 _**About my profile pictures: Well, I just like Halo games, that's all.**_
 
-_Currently, I am studying hard to pass the national high school exam in my country so that I can enter a university, in the meantime, I'm participating in 2 competitions, one is the [Agrinho](https://www.sistemafaep.org.br/agrinho/) programming competition, which reports on the study of young people to help the rural area, and the other is the [Maratona Tech](https://maratona.tech/), a "contest" held across the country to boost technological studies in public schools in my country._
+_Currently, I am studying hard to pass the national high school exam in my country so that I can enter a university, in the meantime, I'm participating in [Maratona Tech](https://maratona.tech/), a "contest" held across my country to boost technological studies in public schools in my country._
+
+_I'm very happy and thankful for participating in the [Agrinho](https://www.sistemafaep.org.br/agrinho/) programming competition, which reports on the study of young people to help the rural area. In this competition, I was ranked first in the regional step in Curitiba, and I was invited to receive an award representing my city! This was the first award that I ever had in a competition that I participated. I really thank a lot my teachers and parents that always helped me on this path._
 
 ## Origin of the IzaacWeb website
 
