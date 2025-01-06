@@ -1,6 +1,6 @@
 ## Origin of IzaacCoding36
 
-_Firstly, hello, I'm Izaac Colodel de Oliveira, I'm a 16 year old young man, I live in Curitiba, Capital of the State of Paraná, in Brazil. After a few years of learning about Information Technology (IT), starting during the pandemic years, I decided to dedicate myself fully to it. A few years later, I started developing websites and designs using some mobile platforms (like [Figma](https://www.figma.com/) and [Acode](https://acode.app/)), since at the time I didn't have a computer or notebook._
+_Firstly, hello, I'm Izaac Colodel de Oliveira, I'm a 17 year old young man, I live in Curitiba, Capital of the State of Paraná, in Brazil. After a few years of learning about Information Technology (IT), starting during the pandemic years, I decided to dedicate myself fully to it. A few years later, I started developing websites and designs using some mobile platforms (like [Figma](https://www.figma.com/) and [Acode](https://acode.app/)), since at the time I didn't have a computer or notebook._
 
 _Before developing websites and designs, I started developing some minigames on the [Scratch](https://scratch.mit.edu/) platform at my school, but nothing more than that. A year later, I finally started learning web development through courses provided by my school that are funded by the state government for students._
 
@@ -10,7 +10,7 @@ _I'm learning more Front-End concepts and other areas of web development, other 
 
 _**About my profile pictures: Well, I just like Halo games, that's all.**_
 
-_Currently, I am studying hard to pass the national high school exam in my country so that I can enter a university, in the meantime, I'm participating in [Maratona Tech](https://maratona.tech/), a "contest" held across my country to boost technological studies in public schools in my country._
+_Currently, I am looking to enter a university to study cybersecurity, in the meantime, I am participating in a [National Artificial Intelligence Olympics](https://www.oniabrasil.com.br/) that is taking place in my country to encourage technology in our lives. I am also preparing some needs for my future professional life that will soon be happening._
 
 _I'm very happy and thankful for participating in the [Agrinho](https://www.sistemafaep.org.br/agrinho/) programming competition, which reports on the study of young people to help the rural area. In this competition, I was ranked first in the regional step in Curitiba, and I was invited to receive an award representing my city! This was the first award that I ever had in a competition that I participated. I really thank a lot my teachers and parents that always helped me on this path._
 
