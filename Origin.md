@@ -4,13 +4,13 @@ _Firstly, hello, I'm Izaac Colodel de Oliveira, I'm a 17 year old young man, I l
 
 _Before developing websites and designs, I started developing some minigames on the **[Scratch](https://scratch.mit.edu/)** platform at my school, but nothing more than that. A year later, I finally started learning web development through courses provided by my school that are funded by the state government for students._
 
-_In the midst of these developments, I didn't have a way to share all these great projects I created, so I decided to create a name to host my projects and **(optionally)** my professional future. This way, I created the name IzaacCoding36, which is being used for the github and courses I am currently taking._
+_In the midst of these developments, I didn't have a way to share all these great projects I created, so I decided to create a name to host my projects and **(optionally)** my professional future. This way, I created the name IzaacCoding36, which is being used for the github and courses I'm currently taking._
 
 _I'm learning more Front-End concepts and other areas of web development, other than that, I'm studying programming with bash-script, python and sql, some Data Science and Cybersecurity concepts, everything I'm studying I use to automate my tasks and improve the projects I have already developed. And that includes IzaacWeb._
 
 _**About my profile pictures: Well, I just like Halo games, that's all.**_
 
-_Currently, I am looking to enter a university to study cybersecurity, in the meantime, I am participating in a **[National Artificial Intelligence Olympics](https://www.oniabrasil.com.br/)** that is taking place in my country to encourage technology in our lives. I am also preparing some needs for my future professional life that will soon be happening._
+_I'm currently studying **Technology in Cybersecurity and Defense Management at UNINTER University (International University Center)** to  improve my knowledge in cybersecurity, and studying machine learning while I'm participating in the third phase of the **[National Olympiad of Artificial Intelligence (ONIA, in Brazil)](https://www.oniabrasil.com.br/)** that is taking place in my country to encourage the devolpment of AI technology in our lives and to prepare a team for the **[International Olympiad of Artificial Intelligence (IOAI)](https://ioai-official.org/)**, happening this year in August 2nd at Beijing, China. I'm also preparing some needs for my future professional life that will soon be happening._
 
 _I'm very happy and thankful for participating in the **[Agrinho](https://www.sistemafaep.org.br/agrinho/)** programming competition, which reports on the study of young people to help the rural area. In this competition, **I was ranked first in the regional step in Curitiba, and I was invited to receive an award representing my city!** This was the first award that I ever had in a competition that I participated. I really thank a lot my teachers and parents that always helped me on this path._
 
