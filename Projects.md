@@ -19,8 +19,24 @@ Believe it or not, this Pong game was the actual first project I've ever develop
 
 ---
 
+## High School page
+
+> Check the project _**[link](https://www.figma.com/proto/uwYGIm9oWndsBgP0lbiugc/Site-da-Escola--Mobile-?node-id=1-2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2)**_ or the _**[github repository](https://github.com/IzaacCoding36/Site-da-escola).**_
+
+This project I've developed was a High School website prototype, created in _**[Figma](https://www.figma.com/)**_ using my smartphone, it shows some experiences and the overall look of the school i was in
+
+---
+
 ## First HTML page
 
 > Check the project _**[link](https://izaaccoding36.github.io/Primeiro-HTML/)**_ or the _**[github repository](https://github.com/IzaacCoding36/Primeiro-HTML).**_
 
-After the Pong game project, I've started learning about Front-End web development, and then I joined github so i could share and store all of my project files, the idea was to create a simple html page, so i had the idea to make a rickroll website to troll my friends _**(lol)*_
+After the High School project, I've started learning about Front-End web development, and then I joined github so i could share and store all of my project files, the idea was to create a simple html page, so i had the idea to make a rickroll website to troll my friends _**(lol)**_
+
+---
+
+## NeoTron
+
+> Check the project _**[link](https://neotron3000.vercel.app/)**_ or the _**[github repository](https://github.com/IzaacCoding36/NeoTron).**_
+
+In this project, I started learning about html DOM development, including JavaScript to improve the website and the UX in general, so, basically, NeoTron is a website where you can create robots while upgrading/downgrading it to start its production, mainly created for learning
