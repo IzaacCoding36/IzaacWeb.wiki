@@ -4,13 +4,13 @@
 
 # Welcome to the IzaacWeb wiki!
 
-**_This wiki was created to display the purpose of this website and its entire creation process._**
+_**This wiki was created to display the purpose of this website and its entire creation process.**_
 
 ---
 
 ## Here you can check:
 
-- **_IzaacWeb Wiki Homepage (You're here)_**
-- **_The Origin of IzaacCoding36 (creator of this website) and the first idea of my projects_**
-- **_Development and Versions_**
-- **_All Projects i've made so far_**
+- _**IzaacWeb Wiki Homepage (You're here)**_
+- _**[The Origin of IzaacCoding36 (creator of this website) and the first idea of my projects](https://github.com/IzaacCoding36/IzaacWeb/wiki/Origin)**_
+- _**[Development and Versions](https://github.com/IzaacCoding36/IzaacWeb/wiki/Development-and-Versions)**_
+- _**All Projects i've made so far**_
