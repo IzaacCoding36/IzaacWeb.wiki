@@ -6,7 +6,7 @@
 
 ## _**IzaacWeb V1.0.0**_ 
 
-_The first version of my website _**(NecroWeb, created in 11/may/2023)**_ is pretty horrible, because I just programmed it using my smartphone, and I had no knowledge about programming yet. When creating the first version of my website, I still didn't had an original idea for a title or name for my website, so I named it _**NecroWeb**_, inspired by my character from the _**[ROBLOX](https://www.roblox.com/pt/users/440304081/profile?friendshipSourceType=PlayerSearch)**_ gaming platform. To create it, I used as a base a website model offered by the course platform that I used to program _**([ALURA](https://www.alura.com.br/))**_, from there, I simply customized the website by changing the codes to leave the website with my style and my please._
+_The first version of my website _**(NecroWeb, created in 11/may/2023)**_ is pretty horrible, because I just programmed it using my smartphone, and I had no knowledge about programming yet. When creating the first version of my website, I still didn't had an original idea for a title or name for my website, so I named it _**NecroWeb**_, inspired by my character from the _**[ROBLOX](https://www.roblox.com/pt/users/440304081/profile?friendshipSourceType=PlayerSearch)**_ gaming platform. To create it, I used as a base a website model offered by the course platform that I used to program _**([ALURA](https://cursos.alura.com.br/user/izaaccoding36))**_, from there, I simply customized the website by changing the codes to leave the website with my style and my please._
 
 ---
 
