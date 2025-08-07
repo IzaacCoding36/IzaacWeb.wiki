@@ -55,3 +55,12 @@ In this project, I've learned about LocalStorage by using JavaScript to store in
 
 > Check the project _**[link](https://izaacweb.vercel.app/)**_ or the _**[github repository](https://github.com/IzaacCoding36/IzaacWeb).**_
 
+This is my most loved project so far, the IzaacWeb was first developed as my personal project _**(by that, i mean the first project that wasn't developed for learning purposes)**_, the main objective of this website was to share my projects in first place, but as time moves on, i decided to include my very own portfolio on it, and a new whole project, called Terminal Bot that would be added later-on.
+
+- IzaacWeb is still in development, so I'll always add a few updates to make sure everything is working fine, plus, including some more modern features, to keep up with all the new technologies being developed nowadays
+
+---
+
+## Transformative Actions
+
+> Check the project _**[link](https://acoes-transformadoras.vercel.app/)**_ or the _**[github repository](https://github.com/IzaacCoding36/Acoes-transformadoras).**_
