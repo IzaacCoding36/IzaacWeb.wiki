@@ -6,7 +6,7 @@
 
 _Firstly, hello, _**I'm Izaac Colodel de Oliveira, I'm a 17 year old young man, I live in Curitiba, Capital of the State of Paraná, in Brazil**_. After a few years of learning about Information Technology _**(IT)**_, starting during the pandemic years _**(in 2020)**_, I've decided to dedicate myself fully to it. A few years later, I started developing websites and designs using some mobile platforms _**(like [Figma](https://www.figma.com/) and [Acode](https://acode.app/))**_, since at the time I didn't had a computer or a laptop._
 
-_**About my profile pictures: Well, I just like Halo games, that's all.**_
+> _**About my profile pictures: Well, I just like Halo games, that's all.**_
 
 _Before developing websites and designs, I've started developing some minigames on the _**[Scratch](https://scratch.mit.edu/)**_ platform at my school in _**2021**_, but nothing more than that. A year later _**(in 2022)**_, I finally started learning web development through courses provided by my school that were funded by the state government for students._
 
@@ -32,6 +32,6 @@ _Currently, I want this website to be my portal to share all my knowledge, my pr
 
 _Terminal Bot initially started as a way to learn how to write Bash Script codes for me to use on my laptop's Linux terminal. Over time, I've developed a script for automating tasks, computer checkups, weather, time, a mini file encryption and decryption system, and a small game for me to have fun while I learned how to program with Bash. When I was out of ideas for a while, I decided to combine all these codes into a single script, and I thought about adding an interaction with whoever uses this script, with a certain inspiration also from the growing evolution of _**Artificial Intelligence**_ in people's lifes, then came the great idea of ​​creating Terminal Bot, a "bot" programmed to perform certain functions that I developed. It really was a very interesting project but unfortunately it didn't make much progress due to the few resources that could be used _**only locally**_._ 
 
-_The original Terminal Bot script can be found _**[here](https://github.com/IzaacCoding36/Shell_testes/blob/main/Terminal%20Bot/Terminal_bot.sh)**_._
+> _The original Terminal Bot script can be found _**[here](https://github.com/IzaacCoding36/Shell_testes/blob/main/Terminal%20Bot/Terminal_bot.sh)**_._
 
 _After a few months, I decided to rescue this project to improve it, I didn't know how, but then I thought about redoing the entire Terminal Bot in JavaScript to add it to my website, this took a long time, but after countless tests and changes, finally the new Terminal Bot arrives at IzaacWeb, with an impeccable look, and with updated functions to be able to work on the web, now the Terminal Bot has several possibilities of updating, because JavaScript, integrated into a website can do many things that use internet tools._
