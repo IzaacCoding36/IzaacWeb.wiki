@@ -1,1 +1,1 @@
-**_Github - IzaacWeb Wiki - Made by [IzaacCoding36](github.com/IzaacCoding36)_**
+_**Github - IzaacWeb Wiki - Made by [IzaacCoding36](github.com/IzaacCoding36)**_
