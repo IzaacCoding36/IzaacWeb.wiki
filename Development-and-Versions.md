@@ -42,6 +42,8 @@ _During this time, I signed up for the _**[Copilot Pro](https://github.com/featu
 
 _In this version, the entire design of the page was updated, as well as the entire concept of responsiveness for different screens. With this in hand, the website was impeccable. Along with this, a light and dark theme system was also added to the website, something that had been missing for some time in my opinion. And since the website is now already 2 years old, I brought it back to life with this new update, making it increasingly more favorable to the public. It also includes the newest version 22 of Node.js for the distribution of my website by Vercel, replacing the old version 18._
 
+_And finally, Terminal Bot has also been robustly updated, with bug fixes._
+
 # Versions
 
 - _**IzaacWeb V1.0.0:**_ _[link](https://necroweb-foq22nr40-zackcoding36.vercel.app/)_ (unstable)
