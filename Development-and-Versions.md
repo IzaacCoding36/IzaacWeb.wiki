@@ -34,10 +34,19 @@ _With some more resources that I've learned, I improved several elements of the 
 
 ---
 
+## _**IzaacWeb V5.0.0:**_
+
+_After version 4 of IzaacWeb, I felt that the website needed a major overhaul, so I decided to take matters into my own hands and rebuild the entire website from scratch. This would make it easier to separate the pages into modules, and it would give my website a modern, new look._
+
+_During this time, I signed up for the _**[Copilot Pro](https://github.com/features/copilot/plans)**_ plan in _**[Github](https://github.com)**_, and that helped me rebuild all the websites I had developed, including IzaacWeb. In the end, all the websites were redesigned._
+
+_In this version, the entire design of the page was updated, as well as the entire concept of responsiveness for different screens. With this in hand, the website was impeccable. Along with this, a light and dark theme system was also added to the website, something that had been missing for some time in my opinion. And since the website is now already 2 years old, I brought it back to life with this new update, making it increasingly more favorable to the public. It also includes the newest version 22 of Node.js for the distribution of my website by Vercel, replacing the old version 18.
+
 # Versions
 
 - _**IzaacWeb V1.0.0:**_ _[link](https://necroweb-foq22nr40-zackcoding36.vercel.app/)_ (unstable)
 - _**IzaacWeb V2.0.0:**_ _[link](https://izaacweb-phi3ji7ds-izaaccoding36.vercel.app/)_
 - _**IzaacWeb V3.0.0:**_ _[link](https://izaacweb-oc9diijpm-izaaccoding36.vercel.app/)_
 - _**IzaacWeb V4.0.0:**_ _[link](https://izaacweb-4m072d7i1-izaaccoding36s-projects.vercel.app/)_
+- _**IzaacWeb V5.0.0:**_ _[link](https://izaacweb-956itnp7e-izaaccoding36s-projects.vercel.app/)_
 - _**Actual Version:**_ _[link](https://izaacweb.vercel.app)_
