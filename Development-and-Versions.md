@@ -45,8 +45,8 @@ _In this version, the entire design of the page was updated, as well as the enti
 # Versions
 
 - _**IzaacWeb V1.0.0:**_ _[link](https://necroweb-foq22nr40-zackcoding36.vercel.app/)_ (unstable)
-- _**IzaacWeb V2.0.0:**_ _[link](https://izaacweb-phi3ji7ds-izaaccoding36.vercel.app/)_
-- _**IzaacWeb V3.0.0:**_ _[link](https://izaacweb-oc9diijpm-izaaccoding36.vercel.app/)_
-- _**IzaacWeb V4.0.0:**_ _[link](https://izaacweb-4m072d7i1-izaaccoding36s-projects.vercel.app/)_
+- _**IzaacWeb V2.0.0:**_ _[link](https://izaacweb-phi3ji7ds-izaaccoding36.vercel.app/eng.html)_
+- _**IzaacWeb V3.0.0:**_ _[link](https://izaacweb-oc9diijpm-izaaccoding36.vercel.app/eng.html)_
+- _**IzaacWeb V4.0.0:**_ _[link](https://izaacweb-4m072d7i1-izaaccoding36s-projects.vercel.app/eng.html)_
 - _**IzaacWeb V5.0.0:**_ _[link](https://izaacweb-956itnp7e-izaaccoding36s-projects.vercel.app/eng-dark.html)_
-- _**Actual Version:**_ _[link](https://izaacweb.vercel.app)_
+- _**Actual Version:**_ _[link](https://izaacweb.vercel.app/eng-dark.html)_
