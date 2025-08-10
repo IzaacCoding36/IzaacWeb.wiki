@@ -8,5 +8,6 @@ _**IzaacWeb Wiki Pages in English:**_
 _**Páginas IzaacWeb Wiki em Português Brasileiro:**_
 
 - _**[Início](https://github.com/IzaacCoding36/IzaacWeb/wiki/In%C3%ADcio)**_
+- _**[Origem](https://github.com/IzaacCoding36/IzaacWeb/wiki/Origem)**_
 
 > em desenvolvimento | in development
