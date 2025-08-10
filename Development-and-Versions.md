@@ -44,6 +44,8 @@ _In this version, the entire design of the page was updated, as well as the enti
 
 _And finally, Terminal Bot has also been robustly updated, with bug fixes._
 
+> _**In this version, IzaacWeb reaches 2 years of service**_
+
 # Versions
 
 - _**IzaacWeb V1.0.0:**_ _[link](https://necroweb-foq22nr40-zackcoding36.vercel.app/)_ (unstable)
