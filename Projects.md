@@ -73,7 +73,7 @@ This website was created for the 2023 _**[Agrinho](https://www.sistemafaep.org.b
 
 ## Light Cake
 
-> Check the project _**[link](https://light-cake.vercel.app/)**_ or the _**[github repository](https://github.com/IzaacCoding36/Light-Cake).**_
+> Check the project _**[link](https://light-cake.vercel.app/Tema_Escuro.html)**_ or the _**[github repository](https://github.com/IzaacCoding36/Light-Cake).**_
 
 This website was created with the help of my colleague _**[ggon77](https://github.com/ggon77)**_, this project aimed to create a website focused on entrepreneurship, sharing a project that had advertising aimed at the public.
 
