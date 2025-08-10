@@ -6,7 +6,7 @@
 
 _Firstly, hello, _**I'm Izaac Colodel de Oliveira, I'm a 17 year old young man, I live in Curitiba, Capital of the State of Paraná, in Brazil**_. After a few years of learning about Information Technology _**(IT)**_, starting during the pandemic years _**(in 2020)**_, I've decided to dedicate myself fully to it. A few years later, I started developing websites and designs using some mobile platforms _**(like [Figma](https://www.figma.com/) and [Acode](https://acode.app/))**_, since at the time I didn't had a computer or a laptop._
 
-> _**About my profile pictures: Well, I just like Halo games, that's all.**_
+> _**About my profile picture: Well, I just like Halo games, that's all.**_
 
 _Before developing websites and designs, I've started developing some minigames on the _**[Scratch](https://scratch.mit.edu/)**_ platform at my school in _**2021**_, but nothing more than that. A year later _**(in 2022)**_, I finally started learning web development through courses provided by my school that were funded by the state government for students._
 
