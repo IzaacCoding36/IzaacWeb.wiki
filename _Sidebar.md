@@ -5,6 +5,8 @@ _**IzaacWeb Wiki Pages in English:**_
 - _**[Development and Versions](https://github.com/IzaacCoding36/IzaacWeb/wiki/Development-and-Versions)**_
 - _**[Projects](https://github.com/IzaacCoding36/IzaacWeb/wiki/Projects)**_
 
-_**IzaacWeb Wiki Pages em Português Brasileiro:**_
+_**Páginas IzaacWeb Wiki em Português Brasileiro:**_
+
+- _**[Início](https://github.com/IzaacCoding36/IzaacWeb/wiki/In%C3%ADcio)**_
 
 > em desenvolvimento | in development
