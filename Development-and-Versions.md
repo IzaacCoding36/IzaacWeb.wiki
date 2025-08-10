@@ -12,7 +12,7 @@ _The first version of my website _**(NecroWeb, created in 11/may/2023)**_ is pre
 
 ## _**IzaacWeb V2.0.0**_ 
 
-_After some time learning more about programming and improving my website, I decided to redo it from scratch, because this way I would know how I could improve it and this way it would be easier to fix problems that may arise in the future. After a few days of development, I managed to create the definitive version of my website, _**IzaacWeb**_, which is still available today. In this remake of the website, the concepts of responsiveness, design, styling, and link functionality were improved _**(which previously were not beign worked)**_._
+_After some time learning more about programming and improving my website, I decided to redo it from scratch, because this way I would know how I could improve it and this way it would be easier to fix problems that may arise in the future. After a few days of development, I managed to create the definitive version of my website, _**IzaacWeb**_, which is still available today. In this remake of the website, the concepts of responsiveness, design, styling, and link functionality were improved _**(which previously weren't beign worked)**_._
 
 ---
 
