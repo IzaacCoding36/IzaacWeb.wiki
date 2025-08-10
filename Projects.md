@@ -167,7 +167,7 @@ I created this website to develop a password creation project using JavaScript, 
 
 > Check the project _**[link](https://agrotech-agr.vercel.app/eng2.html)**_ or the _**[github repository](https://github.com/IzaacCoding36/AgroTech).**_
 
-This website was created to participate again in the 2024 Agrinho state competition for Front-End programming, this year, this project was awarded as one of the best, this time, I represented Colégio Edtadual Hasdrubal Bellegard, which was the school where I studied, and I also represented my city (Curitiba).
+This website was created to participate again in the 2024 _**[Agrinho](https://www.sistemafaep.org.br/agrinho/)**_ state competition for Front-End programming, this year, this project was awarded as one of the best, this time, I represented Colégio Edtadual Hasdrubal Bellegard, which was the school where I studied, and I also represented my city (Curitiba).
 
 - This website addresses topics such as how technology impacts agribusiness and the city's influence on rural areas.
 
