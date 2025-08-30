@@ -83,7 +83,7 @@ Este site foi criado com a ajuda do meu colega _**[ggon77](https://github.com/gg
 
 > Confira o _**[repositório do github](https://github.com/IzaacCoding36/Projetos-Tinkercad).**_
 
-Este projeto foi criado para programar na plataforma [Tinkercad](https://www.tinkercad.com/) e no sistema Arduino.
+Este projeto foi criado para programar na plataforma _**[Tinkercad](https://www.tinkercad.com/)**_ e no sistema Arduino.
 
 ---
 
@@ -203,7 +203,7 @@ Este site foi criado para desenvolver um sistema gráfico, analisando minha API 
 
 > Confira o _**[repositório do github](https://github.com/IzaacCoding36/Projeto-ONIA).**_
 
-Este projeto foi desenvolvido para a primeira [Olimpíada Nacional de Inteligência Artificial (ONIA)](https://www.oniabrasil.com.br/) do Brasil, aqui, aprendi vários conceitos sobre Machine Learning e Inteligência Artificial, e com base nisso, tive que desenvolver um código para treinar um modelo de algoritmo e classificar os dados, e com base no resultado de precisão da classificação, este projeto chegou aos finalistas, dentro de 700 mil participantes, me classifiquei entre os 234 finalistas.
+Este projeto foi desenvolvido para a primeira _**[Olimpíada Nacional de Inteligência Artificial (ONIA)](https://www.oniabrasil.com.br/)**_ do Brasil, aqui, aprendi vários conceitos sobre Machine Learning e Inteligência Artificial, e com base nisso, tive que desenvolver um código para treinar um modelo de algoritmo e classificar os dados, e com base no resultado de precisão da classificação, este projeto chegou aos finalistas, dentro de 700 mil participantes, me classifiquei entre os 234 finalistas.
 
 ---
 
