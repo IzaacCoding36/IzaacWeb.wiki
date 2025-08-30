@@ -207,6 +207,14 @@ This project was developed for the first [National Artificial Intelligence Olymp
 
 ---
 
+## BoS Discord Bot
+
+> Check the project _**[link](https://bos-bot.vercel.app)**_ or the _**[github repository](https://github.com/IzaacCoding36/BoS-Discord-Bot).**_
+
+I developed this project as a way to test my bot that I've been developing to use in _**[Discord](https://discord.com)**_, and as a way to share it, I decided to create a website to show its development.
+
+---
+
 # List of all projects:
 
 - _**[Pong Game](https://jogo-pong-js.vercel.app/)**_
@@ -230,6 +238,7 @@ This project was developed for the first [National Artificial Intelligence Olymp
 - _**[Secret Number](https://dados-dinamicos.vercel.app/)**_
 - _**[Dynamic Data](https://dados-dinamicos.vercel.app/)**_
 - _**[ONIA Project](https://github.com/IzaacCoding36/Projeto-ONIA)**_
+- _**[BoS Discord Bot](https://bos-bot.vercel.app)**_
 
 ---
 
