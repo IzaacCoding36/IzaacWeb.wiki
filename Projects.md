@@ -83,7 +83,7 @@ This website was created with the help of my colleague _**[ggon77](https://githu
 
 > Check the project _**[github repository](https://github.com/IzaacCoding36/Projetos-Tinkercad).**_
 
-This project was created to program in the [Tinkercad](https://www.tinkercad.com/) and Arduino platform systems.
+This project was created to program in the _**[Tinkercad](https://www.tinkercad.com/)**_ and Arduino platform systems.
 
 ---
 
@@ -203,7 +203,7 @@ This website was created to develop a graphics system, analyzing its own API and
 
 > Check the project _**[github repository](https://github.com/IzaacCoding36/Projeto-ONIA).**_
 
-This project was developed for the first [National Artificial Intelligence Olympiad in Brazil (ONIA)](https://www.oniabrasil.com.br/), here, I learned numerous concepts about Machine Learning and Artificial Intelligence, and based on that, I had to develop a code to train an algorithm model and classify data, and based on the result of accuracy of the classification, this project reached the finalists, within 700 thousand participants, I classified myself among the 234 finalists.
+This project was developed for the first _**[National Artificial Intelligence Olympiad in Brazil (ONIA)](https://www.oniabrasil.com.br/)**_, here, I learned numerous concepts about Machine Learning and Artificial Intelligence, and based on that, I had to develop a code to train an algorithm model and classify data, and based on the result of accuracy of the classification, this project reached the finalists, within 700 thousand participants, I classified myself among the 234 finalists.
 
 ---
 
