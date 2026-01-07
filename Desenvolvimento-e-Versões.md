@@ -48,9 +48,6 @@ _E finalmente, o Terminal Bot também foi robustamente atualizado, com correçõ
 
 # Versões
 
-- _**IzaacWeb V1.0.0:**_ _[link](https://necroweb-foq22nr40-zackcoding36.vercel.app/)_ (unstable)
-- _**IzaacWeb V2.0.0:**_ _[link](https://izaacweb-phi3ji7ds-izaaccoding36.vercel.app/)_
-- _**IzaacWeb V3.0.0:**_ _[link](https://izaacweb-oc9diijpm-izaaccoding36.vercel.app/)_
 - _**IzaacWeb V4.0.0:**_ _[link](https://izaacweb-4m072d7i1-izaaccoding36s-projects.vercel.app/)_
 - _**IzaacWeb V5.0.0:**_ _[link](https://izaacweb-956itnp7e-izaaccoding36s-projects.vercel.app/)_
 - _**Versão Atual:**_ _[link](https://izaacweb.vercel.app/)_
