@@ -48,9 +48,6 @@ _And finally, Terminal Bot has also been robustly updated, with bug fixes._
 
 # Versions
 
-- _**IzaacWeb V1.0.0:**_ (unavaible)
-- _**IzaacWeb V2.0.0:**_ (unavaible)
-- _**IzaacWeb V3.0.0:**_ (unavaible)
 - _**IzaacWeb V4.0.0:**_ _[link](https://izaacweb-4m072d7i1-izaaccoding36s-projects.vercel.app/eng.html)_
 - _**IzaacWeb V5.0.0:**_ _[link](https://izaacweb-956itnp7e-izaaccoding36s-projects.vercel.app/eng-dark.html)_
 - _**Actual Version:**_ _[link](https://izaacweb.vercel.app/eng.html)_
