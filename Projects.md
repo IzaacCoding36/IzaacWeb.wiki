@@ -209,7 +209,7 @@ This project was developed for the first _**[National Artificial Intelligence Ol
 
 ## BoS Discord Bot
 
-> Check the project _**[link](https://bos-bot.vercel.app)**_ or the _**[github repository](https://github.com/IzaacCoding36/BoS-Discord-Bot).**_
+> Check the project _**[link](https://liberty-prime-bot.vercel.app/)**_ or the _**[github repository](https://github.com/IzaacCoding36/Liberty-Prime-Discord-Bot).**_
 
 I developed this project as a way to test my bot that I've been developing to use in _**[Discord](https://discord.com)**_, and as a way to share it, I decided to create a website to show its development.
 
@@ -238,7 +238,7 @@ I developed this project as a way to test my bot that I've been developing to us
 - _**[Secret Number](https://dados-dinamicos.vercel.app/)**_
 - _**[Dynamic Data](https://dados-dinamicos.vercel.app/)**_
 - _**[ONIA Project](https://github.com/IzaacCoding36/Projeto-ONIA)**_
-- _**[BoS Discord Bot](https://bos-bot.vercel.app)**_
+- _**[Liberty Prime Discord Bot](https://liberty-prime-bot.vercel.app/)**_
 
 ---
 
