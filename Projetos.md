@@ -207,9 +207,9 @@ Este projeto foi desenvolvido para a primeira _**[Olimpíada Nacional de Intelig
 
 ---
 
-## BoS Discord Bot
+## Liberty Prime Discord Bot
 
-> Confira o _**[link](https://bos-bot.vercel.app)**_ do projeto ou o _**[repositório do github](https://github.com/IzaacCoding36/BoS-Discord-Bot).**_
+> Confira o _**[link](https://liberty-prime-bot.vercel.app/)**_ do projeto ou o _**[repositório do github](https://github.com/IzaacCoding36/Liberty-Prime-Discord-Bot).**_
 
 Desenvolvi esse projeto como uma forma de testar meu bot que venho desenvolvendo para usar no _**[Discord](https://discord.com)**_, e como forma de compartilhá-lo, decidi criar um site para mostrar seu desenvolvimento.
 
@@ -238,8 +238,8 @@ Desenvolvi esse projeto como uma forma de testar meu bot que venho desenvolvendo
 - _**[Secret Number](https://dados-dinamicos.vercel.app/)**_
 - _**[Dynamic Data](https://dados-dinamicos.vercel.app/)**_
 - _**[ONIA Project](https://github.com/IzaacCoding36/Projeto-ONIA)**_
-- _**[BoS Discord Bot](https://bos-bot.vercel.app)**_
+- _**[Liberty Prime Discord Bot](https://liberty-prime-bot.vercel.app/)**_
 
 ---
 
-> É isso, pessoal ;)
+> Isso é tudo, pessoal ;)
