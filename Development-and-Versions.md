@@ -36,7 +36,7 @@ _With some more resources that I've learned, I improved several elements of the 
 
 ## _**IzaacWeb V5.0:**_
 
-_After version 4 of IzaacWeb, I felt that the website needed a major overhaul, so I decided to take matters into my own hands and rebuild the entire website from scratch. This would make it easier to separate the pages into modules, and it would give my website a modern, new look._
+_After version 4.0 of IzaacWeb, I felt that the website needed a major overhaul, so I decided to take matters into my own hands and rebuild the entire website from scratch. This would make it easier to separate the pages into modules, and it would give my website a modern, new look._
 
 _During this time, I signed up for the _**[Copilot Pro](https://github.com/features/copilot/plans)**_ plan in _**[Github](https://github.com)**_, and that helped me rebuild all the websites I had developed, including IzaacWeb. In the end, all the websites were redesigned._
 
