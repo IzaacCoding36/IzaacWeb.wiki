@@ -48,4 +48,4 @@ _And finally, Terminal Bot has also been robustly updated, with bug fixes._
 
 # Versions
 
-- _**Current Version: 5.1 (3rd Year of Service)**_ _[link](https://izaacweb.vercel.app/eng.html)_
+- _**Current Version: 5.1 (3rd Year of Service)**_ - _[link](https://izaacweb.vercel.app/eng.html)_
