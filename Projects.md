@@ -207,7 +207,7 @@ This project was developed for the first _**[National Artificial Intelligence Ol
 
 ---
 
-## BoS Discord Bot
+## Liberty Prime Bot
 
 > Check the project _**[link](https://liberty-prime-bot.vercel.app/)**_ or the _**[github repository](https://github.com/IzaacCoding36/Liberty-Prime-Discord-Bot).**_
 
