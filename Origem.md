@@ -4,7 +4,7 @@
 
 # Origem de IzaacCoding36
 
-_Primeiramente, olá, _**Sou Izaac Colodel de Oliveira, tenho 18 anos e moro em Curitiba, Capital do Estado do Paraná, no Brasil**_. Após alguns anos aprendendo sobre Tecnologia da Informação _**(TI)**_, começando durante os anos de pandemia _**(em 2020)**_, decidi me dedicar nessa área. Alguns anos depois, comecei a desenvolver sites e designs utilizando algumas plataformas mobile _**(como [Figma](https://www.figma.com/) e [Acode](https://acode.app/))**_, já que na época eu não tinha computador ou notebook._
+_Primeiramente, olá, _**Sou Izaac Colodel de Oliveira, moro em Curitiba, Capital do Estado do Paraná, no Brasil**_. Após alguns anos aprendendo sobre Tecnologia da Informação _**(TI)**_, começando durante os anos de pandemia _**(em 2020)**_, decidi me dedicar nessa área. Alguns anos depois, comecei a desenvolver sites e designs utilizando algumas plataformas mobile _**(como [Figma](https://www.figma.com/) e [Acode](https://acode.app/))**_, já que na época eu não tinha computador ou notebook._
 
 > _**Sobre minha foto de perfil: Bem, eu só gosto de jogos Halo, só isso.**_
 
