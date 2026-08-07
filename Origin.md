@@ -4,7 +4,7 @@
 
 # Origin of IzaacCoding36
 
-_Firstly, hello, _**I'm Izaac Colodel de Oliveira, I'm a 18 year old young man, I live in Curitiba, Capital of the State of Paraná, in Brazil**_. After a few years of learning about Information Technology _**(IT)**_, starting during the pandemic years _**(in 2020)**_, I've decided to dedicate myself fully to it. A few years later, I started developing websites and designs using some mobile platforms _**(like [Figma](https://www.figma.com/) and [Acode](https://acode.app/))**_, since at the time I didn't had a computer or a laptop._
+_Firstly, hello, _**I'm Izaac Colodel de Oliveira, I live in Curitiba, Capital of the State of Paraná, in Brazil**_. After a few years of learning about Information Technology _**(IT)**_, starting during the pandemic years _**(in 2020)**_, I've decided to dedicate myself fully to it. A few years later, I started developing websites and designs using some mobile platforms _**(like [Figma](https://www.figma.com/) and [Acode](https://acode.app/))**_, since at the time I didn't had a computer or a laptop._
 
 > _**About my profile picture: Well, I just like Halo games, that's all.**_
 
